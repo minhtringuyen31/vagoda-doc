@@ -1,0 +1,91 @@
+# Authors
+
+This project was researched and developed by a dedicated team.
+
+<div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(280px, 1fr))", gap: "1.5rem", marginTop: "2rem" }}>
+  {[
+    {
+      name: "Minh Tri Nguyen",
+      bio: "",
+      avatar: "https://res.cloudinary.com/dgsrxvev1/image/upload/v1708874621/ghhihw0hwm23enqmvghc.png",
+      github: "https://github.com/minhtringuyen31",
+      linkedin: "https://www.linkedin.com/in/nvmtri-us/",
+    },
+    {
+      name: "Hoai Phuong Le",
+      bio: "",
+      avatar: "https://avatars.githubusercontent.com/u/93463190?v=4",
+      github: "https://github.com/PHoaiLe",
+      linkedin: null,
+    },
+    {
+      name: "Thao Lang",
+      bio: "",
+      avatar: "https://avatars.githubusercontent.com/u/90896633?v=4",
+      github: "https://github.com/ThaoLang",
+      linkedin: null,
+    },
+    {
+      name: "Thien Thai",
+      bio: "",
+      avatar: "https://github.com/thienhk15.png",
+      github: "https://github.com/thienhk15",
+      linkedin: null,
+    },
+    {
+      name: "Minh Quang Nguyen",
+      bio: "",
+      avatar: "https://avatars.githubusercontent.com/u/93576098?v=4",
+      github: "https://github.com/MiwaUS7605",
+      linkedin: null,
+    },
+    {
+      name: "Khanh Nguyen Le",
+      bio: "",
+      avatar: "https://avatars.githubusercontent.com/u/79393909?v=4",
+      github: "https://github.com/LHKN",
+      linkedin: null,
+    },
+  ].map((author) => (
+    <div
+      key={author.name}
+      style={{
+        border: "1px solid #e5e7eb",
+        borderRadius: "0.75rem",
+        padding: "1.5rem",
+        background: "var(--nextra-bg)",
+        display: "flex",
+        flexDirection: "column",
+        gap: "0.75rem",
+      }}
+    >
+      <div style={{ display: "flex", alignItems: "center", gap: "1rem" }}>
+        <img
+          src={author.avatar}
+          alt={author.name}
+          style={{
+            width: 52,
+            height: 52,
+            borderRadius: "50%",
+            objectFit: "cover",
+            flexShrink: 0,
+          }}
+        />
+        <div style={{ fontWeight: 700, fontSize: "1rem" }}>{author.name}</div>
+      </div>
+      {author.bio && <div style={{ fontSize: "0.83rem", color: "#6b7280", lineHeight: 1.6 }}>{author.bio}</div>}
+      <div style={{ display: "flex", gap: "0.75rem", marginTop: "0.25rem" }}>
+        {author.github && (
+          <a href={author.github} target="_blank" rel="noopener noreferrer" style={{ fontSize: "0.8rem", color: "#6366f1", textDecoration: "none" }}>
+            GitHub ↗
+          </a>
+        )}
+        {author.linkedin && (
+          <a href={author.linkedin} target="_blank" rel="noopener noreferrer" style={{ fontSize: "0.8rem", color: "#6366f1", textDecoration: "none" }}>
+            LinkedIn ↗
+          </a>
+        )}
+      </div>
+    </div>
+  ))}
+</div>

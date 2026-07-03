@@ -5,7 +5,7 @@ import { useRouter } from "next/router";
 const config: DocsThemeConfig = {
   logo: () => {
     const { darkMode } = useConfig();
-    console.log("Dark Mode: ", darkMode);
+
     return darkMode ? (
       <img
         src="https://res.cloudinary.com/dgsrxvev1/image/upload/v1720526803/dark_xzdwmv.png"
@@ -22,9 +22,6 @@ const config: DocsThemeConfig = {
   },
   project: {
     link: "https://github.com/AIML-In-Ecommerce",
-  },
-  chat: {
-    link: "https://discord.com",
   },
   docsRepositoryBase: "https://github.com/minhtringuyen31/vagoda-doc.git",
   head: (

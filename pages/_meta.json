@@ -7,14 +7,8 @@
   "conclusion": "Conclusion",
   "future-direction": "Future Directions",
   "reference": "Reference",
-  "about": {
-    "title": "About",
+  "authors": {
+    "title": "Author",
     "type": "page"
-  },
-  "contact": {
-    "title": "Contact ↗",
-    "type": "page",
-    "href": "",
-    "newWindow": true
   }
 }
